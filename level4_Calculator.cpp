@@ -3,8 +3,8 @@
 #include <string>
 #include <iomanip>
 #include <sstream>
-#include <cmath>   // sqrt() और cbrt() के लिए
-#include <fstream> // Permanent History के लिए
+#include <cmath>
+#include <fstream>
 
 using namespace std;
 
